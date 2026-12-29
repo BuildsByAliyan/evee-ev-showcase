@@ -15,7 +15,7 @@
     "check": "npm audit --audit-level=high && vite build"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/inter": "^6.0.0",
     "@fontsource-variable/syne": "^5.1.0",
     "@fontsource/jetbrains-mono": "^5.1.0",
     "gsap": "^3.13.0",
