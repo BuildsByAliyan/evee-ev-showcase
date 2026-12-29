@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" class="js">
+<head>
+<!--@include head-->
+<title>Evee Scooter Prices &amp; Instalment Planner in Pakistan — Deals</title>
+<meta name="description" content="Evee electric scooter price guide for Pakistan — graphene, lithium and sodium-ion options for all 8 models — plus an easy instalment planner. Book on WhatsApp.">
+<meta property="og:title" content="Evee Prices &amp; Instalment Planner">
+<meta property="og:description" content="Price guide for every Evee scooter and an instalment planner.">
+</head>
+<body data-page="deals">
+<!--@include header-->
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./index.html">Home</a><b>/</b><span>Deals</span></nav>
+      <h1 data-split>Ride more. <em>Pay smart.</em></h1>
+      <p class="lead" data-reveal>A clear price guide for every Evee, with graphene, lithium and sodium-ion options — and a planner to spread the cost your way.</p>
+    </div>
+  </section>
+
+  <section class="section perks-sec">
+    <div class="wrap"><div class="perk-grid" data-perks></div></div>
+  </section>
+
+  <section class="section guide" id="prices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>Price guide</span>
+        <h2 class="h2" data-split>Every model, <em>every battery.</em></h2>
+      </div>
+      <div class="guide-grid" data-guide></div>
+      <p class="fine" data-reveal>Prices as listed on evee.pk — confirm the current price and any offers with Evee or your dealer.</p>
+    </div>
+  </section>
+
+  <section class="section calc-sec" id="calculator">
+    <div class="wrap calc-grid">
+      <div class="calc-copy">
+        <span class="eyebrow" data-reveal>Instalment planner</span>
+        <h2 class="h2" data-split>Plan it <em>your way.</em></h2>
+        <p class="lead" data-reveal>Choose a model and battery, slide the down payment and see an estimate instantly. This is only a calculator — final terms come from your dealer or financing partner.</p>
+      </div>
+
+      <div class="calc card" data-reveal>
+        <div class="calc-fields">
+          <div class="field"><label for="c-model">Model</label><select id="c-model" data-model></select></div>
+          <div class="field"><label for="c-var">Battery option</label><select id="c-var" data-variant></select></div>
+          <div class="field">
+            <label for="c-down">Down payment <b data-out-down></b></label>
+            <input id="c-down" type="range" min="10" max="60" step="5" value="30" data-down>
+          </div>
+          <div class="field">
+            <span class="lbl">Plan length</span>
+            <div class="chips" role="radiogroup" aria-label="Plan length" data-months>
+              <button type="button" role="radio" aria-checked="false" data-v="6">6 mo</button>
+              <button type="button" role="radio" aria-checked="false" data-v="12">12 mo</button>
+              <button type="button" role="radio" aria-checked="true" data-v="18">18 mo</button>
+              <button type="button" role="radio" aria-checked="false" data-v="24">24 mo</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="c-rate">Yearly markup (estimate) <b data-out-rate></b></label>
+            <input id="c-rate" type="range" min="0" max="25" step="1" value="10" data-rate>
+          </div>
+        </div>
+        <div class="calc-result">
+          <span class="mono">Estimated monthly payment</span>
+          <b class="monthly" data-monthly>—</b>
+          <dl>
+            <div><dt>Scooter price</dt><dd data-r-price>—</dd></div>
+            <div><dt>Down payment</dt><dd data-r-down>—</dd></div>
+            <div><dt>Amount financed</dt><dd data-r-fin>—</dd></div>
+            <div><dt>Total payable</dt><dd data-r-total>—</dd></div>
+          </dl>
+          <a class="btn btn-glow btn-lg magnetic" data-plan-cta href="./contact.html?topic=instalment">Ask about this plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section follow">
+    <div class="wrap">
+      <div class="follow-card card" data-reveal>
+        <div>
+          <span class="eyebrow">Seasonal offers</span>
+          <h2 class="h2">Offers are announced on Evee’s <em>official channels.</em></h2>
+          <p class="lead">Follow Evee for launch news, dealer promotions and giveaways, or message the sales team on WhatsApp.</p>
+        </div>
+        <div class="follow-links" data-social></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!--@include footer-->
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

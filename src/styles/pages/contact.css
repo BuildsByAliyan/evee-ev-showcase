@@ -1,0 +1,27 @@
+.contact-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(24px, 4vw, 70px); align-items: start; }
+.contact-info { display: grid; gap: 20px; }
+.info-list { display: grid; gap: 14px; }
+.info { display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center; padding: 22px 24px; }
+.info .ico { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: var(--grad-btn); box-shadow: 0 8px 28px rgba(237, 28, 36, .4); }
+.info .mono { color: var(--muted); display: block; margin-bottom: 4px; }
+.info b { font: 700 clamp(17px, 1.6vw, 22px)/1.2 var(--font-display); letter-spacing: -.02em; word-break: break-word; }
+.map { aspect-ratio: 16 / 10; }
+.map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.map-label { position: absolute; left: 18px; bottom: 16px; padding: 7px 12px; border-radius: 999px; background: rgba(5, 5, 6, .7); border: 1px solid var(--line); backdrop-filter: blur(8px); }
+.map-ping { transform-origin: 330px 210px; animation: mping 2.2s ease-out infinite; }
+@keyframes mping { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(4.5); opacity: 0; } }
+.form-card { padding: clamp(24px, 3.4vw, 52px); }
+.faq-grid { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(24px, 5vw, 90px); align-items: start; }
+.faq-head { display: grid; gap: 20px; position: sticky; top: 120px; }
+@media (max-width: 1080px) {
+  .contact-grid, .faq-grid { grid-template-columns: 1fr; }
+  .faq-head { position: static; }
+}
+
+a.map { display: block; }
+.social-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.social-row a { padding: 11px 20px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, .06); font-weight: 600; font-size: 14px; transition: background .3s, border-color .3s, transform .3s var(--ease); }
+.social-row a:hover { background: var(--red); border-color: transparent; transform: translateY(-3px); }
+.info b a, .info b span { display: block; }
+.info b a:hover { color: var(--red); }
+.form .fine { margin-top: 0; }

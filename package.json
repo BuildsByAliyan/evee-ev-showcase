@@ -1,0 +1,27 @@
+{
+  "name": "evee-showcase",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Evee electric scooter — frontend showcase website (6 pages)",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "assets": "python3 tools/process_assets.py",
+    "readme:assets": "python3 tools/build_readme_assets.py",
+    "audit": "npm audit --audit-level=high",
+    "check": "npm audit --audit-level=high && vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/syne": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

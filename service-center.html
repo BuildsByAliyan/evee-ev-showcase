@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" class="js">
+<head>
+<!--@include head-->
+<title>Evee Service Center &amp; Dealer Locations in Pakistan — Warranty &amp; Support</title>
+<meta name="description" content="Find an Evee dealer or service center near you, check warranty coverage for every model, and reach the customer support helpline 042-32300720 (Mon–Sat, 9 AM – 8 PM).">
+<meta property="og:title" content="Evee Service Center &amp; Dealer Locations">
+<meta property="og:description" content="Dealers, service centers, warranty coverage and customer support across Pakistan.">
+</head>
+<body data-page="service">
+<!--@include header-->
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./index.html">Home</a><b>/</b><span>Service Center</span></nav>
+      <h1 data-split>Service that <em>comes to you.</em></h1>
+      <p class="lead" data-reveal>Warranty claims without the stress, a growing dealer network and door-to-door service. Call the customer support helpline or find your nearest dealer below.</p>
+      <div class="help-strip" data-reveal>
+        <a class="help-card card" href="tel:+924232300720"><span class="mono">Customer support helpline</span><b>042-32300720</b></a>
+        <div class="help-card card"><span class="mono">Operating hours</span><b>Mon – Sat · 9:00 AM – 8:00 PM</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- services -->
+  <section class="section services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>What we cover</span>
+        <h2 class="h2" data-split>Six ways we keep you <em>riding.</em></h2>
+      </div>
+      <div class="service-grid" data-services></div>
+    </div>
+  </section>
+
+  <!-- dealers -->
+  <section class="section dealers" id="dealers">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>Dealer locations</span>
+        <h2 class="h2" data-split>Find a dealer <em>near you.</em></h2>
+      </div>
+      <div class="d-controls card" data-reveal>
+        <div class="field"><label for="d-q">Search</label><input id="d-q" type="search" maxlength="60" placeholder="Dealer name or city" autocomplete="off" data-q></div>
+        <div class="field"><label for="d-city">City</label><select id="d-city" data-city><option value="">All cities</option></select></div>
+        <label class="check"><input type="checkbox" data-service-only><span>Service centers only</span></label>
+      </div>
+      <p class="d-count mono" data-result-count aria-live="polite"></p>
+      <div class="d-grid" data-dealers></div>
+      <nav class="pager" aria-label="Dealer pages" data-pager></nav>
+      <p class="fine">Showing dealers listed on evee.pk. See the <a class="inline-link" href="https://evee.pk/store-locator/" target="_blank" rel="noopener noreferrer">official store locator</a> for the full, up-to-date list.</p>
+    </div>
+  </section>
+
+  <!-- warranty -->
+  <section class="section warranty">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>Warranty</span>
+        <h2 class="h2" data-split>Know exactly what’s <em>covered.</em></h2>
+      </div>
+      <div class="table-wrap card" data-reveal tabindex="0" role="region" aria-label="Warranty coverage by model">
+        <table class="cmp">
+          <caption class="sr-only">Warranty coverage per part, by model</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">Motor</th><th scope="col">Battery</th><th scope="col">Controller</th><th scope="col">Frame</th><th scope="col">Charger</th></tr></thead>
+          <tbody data-warranty></tbody>
+        </table>
+      </div>
+      <p class="fine" data-reveal>As listed on evee.pk — warranty terms and conditions apply.</p>
+    </div>
+  </section>
+
+  <!-- process -->
+  <section class="section steps-sec">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>How it works</span>
+        <h2 class="h2" data-split>From booking to <em>back on the road.</em></h2>
+      </div>
+      <ol class="step-row" data-steps></ol>
+    </div>
+  </section>
+
+  <!-- request -->
+  <section class="section booking" id="book">
+    <div class="wrap book-grid">
+      <div class="book-copy">
+        <span class="eyebrow" data-reveal>Request service</span>
+        <h2 class="h2" data-split>Tell us what <em>you need.</em></h2>
+        <p class="lead" data-reveal>Fill in the details and send them to the Evee team on WhatsApp or email. This showcase site has no backend — nothing is stored or sent until you press the send button.</p>
+      </div>
+      <div class="book-card card" data-reveal>
+        <form class="form" data-booking-form novalidate>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="form-row">
+            <div class="field"><label for="b-name">Full name</label><input id="b-name" name="name" type="text" maxlength="80" autocomplete="name" placeholder="Your name" required><span class="err"></span></div>
+            <div class="field"><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel" maxlength="20" autocomplete="tel" placeholder="03xx xxxxxxx" required><span class="err"></span></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="b-model">Scooter model</label><select id="b-model" name="model" required data-model-select><option value="">Choose a model</option></select><span class="err"></span></div>
+            <div class="field"><label for="b-service">Service needed</label><select id="b-service" name="service" required data-service-select><option value="">Choose a service</option></select><span class="err"></span></div>
+          </div>
+          <div class="field"><label for="b-city">Your city</label><input id="b-city" name="city" type="text" maxlength="60" autocomplete="address-level2" placeholder="e.g. Lahore" required><span class="err"></span></div>
+          <div class="field"><label for="b-notes">Notes (optional)</label><textarea id="b-notes" name="notes" maxlength="800" placeholder="Describe the issue"></textarea></div>
+          <button class="btn btn-glow btn-lg" type="submit">Prepare my request <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+        <div class="form-ok" data-booking-ok role="status"><h3>Request ready ✓</h3><p data-booking-summary></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section class="section faq">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <span class="eyebrow" data-reveal>FAQ</span>
+        <h2 class="h2" data-split>Good <em>questions.</em></h2>
+      </div>
+      <div class="acc" data-faq data-reveal></div>
+    </div>
+  </section>
+</main>
+
+<!--@include footer-->
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

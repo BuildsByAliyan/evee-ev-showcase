@@ -1,0 +1,5 @@
+Contact: mailto:aliyandev.pk@gmail.com
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, ur
+Canonical: https://buildsbyaliyan.github.io/evee-ev-showcase/.well-known/security.txt
+Policy: https://github.com/BuildsByAliyan/evee-ev-showcase/blob/main/SECURITY.md

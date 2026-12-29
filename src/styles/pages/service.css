@@ -1,0 +1,76 @@
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.svc { padding: clamp(24px, 2.4vw, 36px); display: grid; gap: 16px; min-height: 270px; align-content: start; }
+.svc .ico { width: 56px; height: 56px; border-radius: 18px; display: grid; place-items: center; background: linear-gradient(145deg, rgba(237, 28, 36, .9), rgba(184, 29, 36, .5)); box-shadow: 0 10px 34px rgba(237, 28, 36, .35); transition: transform .6s var(--ease); }
+.svc:hover .ico { transform: rotate(-8deg) scale(1.08); }
+.svc h3 { font-size: clamp(22px, 2vw, 28px); letter-spacing: -.03em; line-height: 1.1; }
+.svc p { color: var(--muted); font-size: 15px; }
+
+.step-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: st; position: relative; }
+.step { position: relative; padding: 26px 22px; border-radius: var(--r-md); border: 1px solid var(--line); background: rgba(255, 255, 255, .04); display: grid; gap: 10px; align-content: start; min-height: 220px; }
+.step::before { counter-increment: st; content: "0" counter(st); font: 700 44px/1 var(--font-display); letter-spacing: -.04em; background: var(--grad-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.step h3 { font-size: 22px; letter-spacing: -.03em; }
+.step p { color: var(--muted); font-size: 14px; }
+
+.book-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 90px); align-items: start; }
+.book-copy { display: grid; gap: 24px; align-content: start; position: sticky; top: 120px; }
+.book-badges { display: flex; gap: 14px; flex-wrap: wrap; }
+.book-badges .tile { display: grid; gap: 2px; padding: 18px 22px; }
+.book-badges b { font: 700 22px var(--font-display); letter-spacing: -.02em; }
+.book-badges small { color: var(--muted); font-size: 13px; }
+.book-card { padding: clamp(22px, 3vw, 44px); }
+
+.loc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.loc { padding: 30px; display: grid; gap: 14px; }
+.loc .pin-ico { width: 44px; height: 44px; border-radius: 50%; background: var(--grad-btn); display: grid; place-items: center; box-shadow: 0 8px 26px rgba(237, 28, 36, .45); }
+.loc h3 { font-size: 32px; letter-spacing: -.04em; }
+.loc p { color: var(--muted); }
+.loc .btn { justify-self: start; margin-top: 6px; }
+
+.faq-grid { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(24px, 5vw, 90px); align-items: start; }
+.faq-head { display: grid; gap: 20px; position: sticky; top: 120px; }
+
+@media (max-width: 1080px) {
+  .service-grid, .loc-grid { grid-template-columns: 1fr 1fr; }
+  .step-row { grid-template-columns: 1fr 1fr; }
+  .book-grid, .faq-grid { grid-template-columns: 1fr; }
+  .book-copy, .faq-head { position: static; }
+}
+@media (max-width: 640px) {
+  .service-grid, .loc-grid, .step-row { grid-template-columns: 1fr; }
+  .step { min-height: 0; }
+}
+
+.help-strip { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 38px; }
+.help-card { padding: 22px 28px; display: grid; gap: 6px; min-width: 260px; }
+.help-card .mono { color: var(--muted); }
+.help-card b { font: 700 clamp(22px, 2.4vw, 34px)/1.1 var(--font-display); letter-spacing: -.03em; }
+a.help-card:hover b { color: var(--red); }
+
+.d-controls { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 18px; align-items: end; padding: 24px 28px; }
+.check { display: inline-flex; gap: 12px; align-items: center; padding: 16px 4px; cursor: pointer; font-weight: 500; }
+.check input { width: 20px; height: 20px; accent-color: var(--red); }
+.d-count { color: var(--muted); margin: 22px 0 16px; }
+.d-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; min-height: 120px; }
+.dealer { padding: 24px 26px; display: grid; gap: 12px; align-content: start; }
+.dealer h3 { font-size: 21px; letter-spacing: -.03em; line-height: 1.15; }
+.dealer .city { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font: 500 12px var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
+.dealer .city::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--red); box-shadow: 0 0 10px var(--red); }
+.badge-svc { justify-self: start; padding: 5px 11px; border-radius: 999px; background: rgba(237, 28, 36, .18); border: 1px solid rgba(237, 28, 36, .55); font: 500 10px var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
+.dealer .d-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.d-empty { grid-column: 1 / -1; padding: 40px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--r-md); }
+.pager { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 34px 0 10px; }
+.pager button { min-width: 44px; height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, .05); font-weight: 600; transition: background .3s, border-color .3s; }
+.pager button:hover:not([disabled]) { border-color: rgba(255, 255, 255, .4); }
+.pager button[aria-current="page"] { background: var(--grad-btn); border-color: transparent; box-shadow: 0 6px 24px rgba(237, 28, 36, .45); }
+.pager button[disabled] { opacity: .35; cursor: default; }
+.inline-link { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+.warranty .table-wrap { padding: 8px; overflow-x: auto; }
+.warranty .cmp tbody td, .warranty .cmp tbody th { white-space: nowrap; }
+.cmp { width: 100%; border-collapse: collapse; min-width: 720px; }
+.cmp th, .cmp td { padding: 18px 20px; text-align: left; border-bottom: 1px solid var(--line); }
+.cmp thead th { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.cmp tbody th { font: 700 18px var(--font-display); letter-spacing: -.02em; }
+.cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: 0; }
+.fine .inline-link { font-family: var(--font-mono); }
+@media (max-width: 1080px) { .d-grid { grid-template-columns: 1fr 1fr; } .d-controls { grid-template-columns: 1fr 1fr; } .check { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .d-grid { grid-template-columns: 1fr; } .d-controls { grid-template-columns: 1fr; padding: 20px; } }
