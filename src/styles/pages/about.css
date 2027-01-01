@@ -54,3 +54,6 @@
   .tl-item { min-height: 0; }
   .video .play { width: 80px; height: 80px; margin: -40px 0 0 -40px; }
 }
+@media (max-width: 480px) {
+  .page-hero h1 { font-size: 11vw; } /* "Revolutionizing" chhoti screen se bahar na nikle */
+}

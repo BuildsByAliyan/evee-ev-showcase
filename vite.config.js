@@ -30,7 +30,7 @@ function csp() {
     transformIndexHtml: {
       order: 'post',
       handler(html, ctx) {
-        if (ctx.server) return html;
+        if (ctx.server || html.includes('Content-Security-Policy')) return html;   // 404.html ki apni CSP hai
         return html.replace('<head>', `<head>\n<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">`);
       }
     }
@@ -45,6 +45,8 @@ function seo() {
       order: 'post',
       handler(html, ctx) {
         if (!SITE_URL.startsWith('http')) return html;
+        // 404 page kisi bhi gehre URL par khul sakta hai, is liye home link absolute hona chahiye
+        if (ctx.path.endsWith('404.html')) return html.replace('href="./"', `href="${SITE_URL}"`);
         const file = (ctx.path || '/index.html').split('/').pop() || 'index.html';
         const loc = SITE_URL + (file === 'index.html' ? '' : file);
         const tags = `<link rel="canonical" href="${loc}">\n<meta property="og:url" content="${loc}">`;
